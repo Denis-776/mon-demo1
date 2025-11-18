@@ -157,7 +157,10 @@ border: 1px solid red
     .header{
 
     }
-    
+    .img-fluid{
+        width: max-content;
+        height: auto;
+    }
 }
 
 
